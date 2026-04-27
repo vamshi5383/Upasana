@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Happy Birthday Upasana ❤️</title>
+    <style>
+        body {
+            background: linear-gradient(to right, #ff758c, #ff7eb3);
+            font-family: Arial, sans-serif;
+            text-align: center;
+            color: #fff;
+            padding-top: 80px;
+        }
+
+        h1 {
+            font-size: 3em;
+        }
+
+        p {
+            font-size: 1.4em;
+            width: 70%;
+            margin: auto;
+        }
+
+        .heart {
+            font-size: 60px;
+            animation: beat 1s infinite;
+            margin: 20px 0;
+        }
+
+        @keyframes beat {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.4); }
+            100% { transform: scale(1); }
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 15px 30px;
+            font-size: 18px;
+            border: none;
+            border-radius: 30px;
+            background-color: #ff3d68;
+            color: white;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #ff1e4d;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🎂 Happy Birthday Upasana 🎂</h1>
+
+    <p>
+        Dear Upasana 💖<br><br>
+        On your special day, I just want to say how incredibly lucky I am to have you in my life.
+        Your smile lights up my world, and your presence makes everything feel perfect.
+    </p>
+
+    <div class="heart">❤️</div>
+
+    <p>
+        Every moment with you is a beautiful memory, and I want to create many more with you...
+    </p>
+
+    <h2>Upasana, will you be mine forever? 💍</h2>
+
+    <button onclick="showLove()">Click for Surprise 💌</button>
+
+    <p id="response"></p>
+
+    <script>
+        function showLove() {
+            document.getElementById("response").innerHTML =
+                "I love you so much, Upasana ❤️ Forever starts with you!";
+        }
+    </script>
+
+</body>
+</html>
